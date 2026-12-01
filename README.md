@@ -30,5 +30,6 @@ This project is a Power BI dashboard designed to analyze Nykaa's customer behavi
 The objective of this project is to transform sales and customer data into meaningful insights using interactive visualizations, helping businesses understand customer behavior, evaluate marketing performance, and make data-driven decisions.
 
 # Screenshot Of The Dashboard
-![Dashboard](
+![Dashboard](https://github.com/Manoj20-hub/Nykaa--Customer-Sales-Analysis-Project/blob/main/Dashboard.png%20(2).png)
+
 
